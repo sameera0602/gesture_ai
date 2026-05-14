@@ -9,13 +9,6 @@
 
 ---
 
-## 📸 Screenshots
-
-> _Place your screenshots in the `screenshots/` folder._
-> Run the app, draw something awesome, press **S** to save it.
-
----
-
 ## ✨ Features
 
 ### Core Gestures
