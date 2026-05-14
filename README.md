@@ -211,5 +211,5 @@ GestureBoard-AI/
 
 ## 📄 License
 
-MIT © 2026  
+SAMEERA © 2026  
 Made with ❤️ using Python, OpenCV & MediaPipe
