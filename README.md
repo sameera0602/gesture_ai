@@ -72,7 +72,7 @@
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/sameera0602/GestureBoard-AI.git
+git clone https://github.com/sameera0602/gesture_ai.git
 cd GestureBoard-AI
 ```
 
